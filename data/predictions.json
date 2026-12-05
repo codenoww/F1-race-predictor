@@ -717,5 +717,247 @@
     "Average finish, last 3 races": 3.883
    }
   }
+ },
+ "2026-23": {
+  "generated_at": "2026-12-05T23:14:06Z",
+  "live": true,
+  "order": [
+   {
+    "pos": 1,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "qpos": 2,
+    "score": 4.25
+   },
+   {
+    "pos": 2,
+    "driver": "HAD",
+    "team": "Red Bull",
+    "qpos": 1,
+    "score": 4.81
+   },
+   {
+    "pos": 3,
+    "driver": "VER",
+    "team": "Red Bull",
+    "qpos": 4,
+    "score": 5.08
+   },
+   {
+    "pos": 4,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "qpos": 3,
+    "score": 5.12
+   },
+   {
+    "pos": 5,
+    "driver": "PIA",
+    "team": "McLaren",
+    "qpos": 5,
+    "score": 6.07
+   },
+   {
+    "pos": 6,
+    "driver": "NOR",
+    "team": "McLaren",
+    "qpos": 7,
+    "score": 6.87
+   },
+   {
+    "pos": 7,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "qpos": 6,
+    "score": 7.33
+   },
+   {
+    "pos": 8,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "qpos": 8,
+    "score": 8.52
+   },
+   {
+    "pos": 9,
+    "driver": "LAW",
+    "team": "RB F1 Team",
+    "qpos": 10,
+    "score": 10.27
+   },
+   {
+    "pos": 10,
+    "driver": "GAS",
+    "team": "Alpine F1 Team",
+    "qpos": 11,
+    "score": 11.05
+   },
+   {
+    "pos": 11,
+    "driver": "LIN",
+    "team": "RB F1 Team",
+    "qpos": 9,
+    "score": 11.32
+   },
+   {
+    "pos": 12,
+    "driver": "HUL",
+    "team": "Audi",
+    "qpos": 12,
+    "score": 11.64
+   },
+   {
+    "pos": 13,
+    "driver": "COL",
+    "team": "Alpine F1 Team",
+    "qpos": 13,
+    "score": 12.04
+   },
+   {
+    "pos": 14,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "qpos": 14,
+    "score": 13.55
+   },
+   {
+    "pos": 15,
+    "driver": "SAI",
+    "team": "Williams",
+    "qpos": 15,
+    "score": 14.06
+   },
+   {
+    "pos": 16,
+    "driver": "BOR",
+    "team": "Audi",
+    "qpos": 16,
+    "score": 14.1
+   },
+   {
+    "pos": 17,
+    "driver": "ALB",
+    "team": "Williams",
+    "qpos": 17,
+    "score": 15.89
+   },
+   {
+    "pos": 18,
+    "driver": "CAM",
+    "team": "Haas F1 Team",
+    "qpos": 18,
+    "score": 15.94
+   },
+   {
+    "pos": 19,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "qpos": 19,
+    "score": 17.04
+   },
+   {
+    "pos": 20,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "qpos": 20,
+    "score": 18.05
+   },
+   {
+    "pos": 21,
+    "driver": "BOT",
+    "team": "Cadillac F1 Team",
+    "qpos": 21,
+    "score": 18.73
+   },
+   {
+    "pos": 22,
+    "driver": "PER",
+    "team": "Cadillac F1 Team",
+    "qpos": 22,
+    "score": 19.09
+   }
+  ],
+  "qualifying": [
+   {
+    "pos": 1,
+    "driver": "HAD",
+    "team": "Red Bull",
+    "gap_pct": 0.0
+   },
+   {
+    "pos": 2,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "gap_pct": 0.139
+   },
+   {
+    "pos": 3,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "gap_pct": 0.243
+   },
+   {
+    "pos": 4,
+    "driver": "VER",
+    "team": "Red Bull",
+    "gap_pct": 0.248
+   },
+   {
+    "pos": 5,
+    "driver": "PIA",
+    "team": "McLaren",
+    "gap_pct": 0.317
+   },
+   {
+    "pos": 6,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "gap_pct": 0.32
+   },
+   {
+    "pos": 7,
+    "driver": "NOR",
+    "team": "McLaren",
+    "gap_pct": 0.42
+   },
+   {
+    "pos": 8,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "gap_pct": 0.517
+   },
+   {
+    "pos": 9,
+    "driver": "LIN",
+    "team": "RB F1 Team",
+    "gap_pct": 1.203
+   },
+   {
+    "pos": 10,
+    "driver": "LAW",
+    "team": "RB F1 Team",
+    "gap_pct": 1.504
+   }
+  ],
+  "model": {
+   "per_unit": {
+    "Qualifying gap to pole (% of lap)": 0.193,
+    "Gap to teammate in qualifying (% of lap)": -0.228,
+    "Qualifying position": 0.549,
+    "Average finish, last 3 races": 0.207
+   },
+   "intercept_units": 2.41,
+   "name": "Weighted ridge regression (linear)",
+   "ridge_penalty": 0.5,
+   "training_races": 46,
+   "training_rows": 957,
+   "intercept": 6.531,
+   "weights": {
+    "Qualifying gap to pole (% of lap)": 3.225,
+    "Gap to teammate in qualifying (% of lap)": -6.727,
+    "Qualifying position": 11.535,
+    "Average finish, last 3 races": 4.215
+   }
+  }
  }
 }
